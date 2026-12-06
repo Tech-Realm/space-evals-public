@@ -1,0 +1,3 @@
+{"id": "good", "reply": "SCORE: 5\nREASON: Correct and specific."}
+{"id": "vague", "reply": "SCORE: 3\nREASON: Correct but vague."}
+{"id": "wrong", "reply": "SCORE: 1\nREASON: The capital is Canberra."}

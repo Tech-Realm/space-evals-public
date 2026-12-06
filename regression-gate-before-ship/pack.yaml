@@ -1,0 +1,31 @@
+name: regression-gate-before-ship
+version: 0.1.0
+category: ai-training
+summary: "Block a model swap when the candidate scores worse than the current model on the same eval set (max drop, or any newly failing case)."
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own code and spec; third-party tools/models keep their own licenses (see refs)"
+status: tested
+proven: false
+public_candidate: true
+routes:
+  - id: python-stdlib
+    cost: local
+    run: "python3 code/gate.py base.json candidate.json --max-drop 0.02 --no-new-fails"
+    needs: {tools: [python3], env: []}
+level: L2
+outcome_id: gate-model-release
+verification: L2
+outcome: "SHIP/BLOCK decision for a model swap"
+inputs: "two run_eval.py JSON reports"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + refs/refs.yaml"
+evidence: "outcome/results.json (run r_94060cc57b, route python-stdlib, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.31s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS 15+ Apple silicon (author machine); Linux + CUDA for GPU routes"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

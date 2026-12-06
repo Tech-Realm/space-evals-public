@@ -1,0 +1,36 @@
+name: llm-judge-rubric
+version: 0.1.0
+category: ai-training
+summary: "Grade open-ended answers 1-5 against a written rubric with an LLM judge (local Ollama first), strict SCORE/REASON parsing and a minimum-mean gate."
+needs: {env: [OPENROUTER_API_KEY], tools: [python3]}
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own code and spec; third-party tools/models keep their own licenses (see refs)"
+status: tested
+proven: false
+public_candidate: true
+routes:
+  - id: ollama-judge
+    cost: local
+    run: "python3 code/judge.py --cases c.jsonl --rubric rubric.txt --ollama llama3.2:3b"
+    needs: {tools: [python3, ollama], env: []}
+    note: "free; prefer a bigger judge than the model under test (llama3.2:3b is the only working local model on 2026-12-04)"
+  - id: openrouter-judge
+    cost: paid
+    needs: {tools: [python3], env: [OPENROUTER_API_KEY]}
+    note: "stronger judge for final decisions"
+level: L2
+outcome_id: grade-answers-with-rubric
+verification: L2
+outcome: "Rubric scores (1-5) per answer with reasons"
+inputs: "question/answer JSONL + rubric"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + refs/refs.yaml"
+evidence: "outcome/results.json (run r_1f5ec5e150, route ollama-judge, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~8.85s local compute per run, API $0 (free route ollama-judge)"
+compatibility: "macOS 15+ Apple silicon (author machine); Linux + CUDA for GPU routes"
+paid_required: false
+own_route: ollama-judge
+authored_by: agent:content

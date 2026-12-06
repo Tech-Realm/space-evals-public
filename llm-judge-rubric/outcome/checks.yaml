@@ -1,0 +1,11 @@
+checks:
+  - name: parse-recorded
+    run: "python3 $LP_PACK_DIR/code/judge.py --cases $LP_PACK_DIR/outcome/fixtures/judge_cases.jsonl --rubric $LP_PACK_DIR/outcome/fixtures/rubric.txt --replies $LP_PACK_DIR/outcome/fixtures/replies.jsonl"
+    expect_regex: "mean 3\\.00 over 3 \\(parse failures 0\\)"
+  - name: live-judge-ranks
+    description: "local llama3.2:3b judge must score the good answer above the wrong one"
+    run: "python3 $LP_PACK_DIR/code/judge.py --cases $LP_PACK_DIR/outcome/fixtures/judge_cases.jsonl --rubric $LP_PACK_DIR/outcome/fixtures/rubric.txt --ollama llama3.2:3b | python3 -c \"import sys,re; d=dict(re.findall(r'^(\\w+) ([1-5])$', sys.stdin.read(), re.M)); print('RANKED' if int(d.get('good',0)) > int(d.get('wrong',9)) else 'WRONG ORDER', d)\""
+    expect_stdout: "RANKED"
+    timeout: 900
+rubric:
+  - "Output matches spec/SPEC.md Goal."

@@ -1,0 +1,96 @@
+{
+  "0.1.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 44.64
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:28:26",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_65d8f69993",
+        "secs": 6.37
+      },
+      {
+        "at": "2026-12-04T10:12:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_e4ea785fe2",
+        "secs": 40.32
+      },
+      {
+        "at": "2026-12-04T17:58:13",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_e09aaf0bae",
+        "secs": 48.89
+      },
+      {
+        "at": "2026-12-04T17:58:55",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_1a7d7f352d",
+        "secs": 41.77
+      },
+      {
+        "at": "2026-12-04T17:59:32",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_736484565d",
+        "secs": 37.65
+      },
+      {
+        "at": "2026-12-04T18:10:30",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_3d1e4e7d39",
+        "secs": 82.6
+      },
+      {
+        "at": "2026-12-04T18:11:40",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_48c2160502",
+        "secs": 70.45
+      },
+      {
+        "at": "2026-12-04T18:12:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_1964b86b10",
+        "secs": 29.09
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 3,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "ollama-local",
+    "run": "r_1964b86b10",
+    "secs": 29.09,
+    "total": 3
+  }
+}

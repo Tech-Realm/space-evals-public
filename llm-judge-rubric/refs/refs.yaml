@@ -1,0 +1,2 @@
+refs:
+  - {url: "https://arxiv.org/abs/2306.05685", rights: "link-only", note: "Judging LLM-as-a-judge (MT-Bench)"}

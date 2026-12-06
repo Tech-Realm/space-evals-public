@@ -1,0 +1,4 @@
+{"id": "capital", "prompt": "What is the capital of Japan? Answer with one word.", "scorer": "contains", "expect": "Tokyo"}
+{"id": "math", "prompt": "What is 17 * 23? Answer with the number only.", "scorer": "number", "expect": 391}
+{"id": "json", "prompt": "Return JSON with keys name and city for a person named Ali from Lahore. JSON only.", "scorer": "json_keys", "expect": ["name", "city"]}
+{"id": "urdu", "prompt": "Translate 'thank you' to Urdu in Roman script, one word.", "scorer": "regex", "expect": "(?i)shukri"}

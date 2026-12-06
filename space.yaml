@@ -1,0 +1,9 @@
+id: evals-public
+title: "Evals (public packs)"
+category: ai-training
+category_title: "AI training & models"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the evals space: 3 complete public packs."
+license: MIT
+env: [OPENROUTER_API_KEY]

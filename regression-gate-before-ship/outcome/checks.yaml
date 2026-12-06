@@ -1,0 +1,9 @@
+checks:
+  - name: ships-better
+    run: "python3 $LP_PACK_DIR/code/gate.py $LP_PACK_DIR/outcome/fixtures/base.json $LP_PACK_DIR/outcome/fixtures/better.json --no-new-fails"
+    expect_stdout: "SHIP"
+  - name: blocks-worse
+    run: "python3 $LP_PACK_DIR/code/gate.py $LP_PACK_DIR/outcome/fixtures/base.json $LP_PACK_DIR/outcome/fixtures/worse.json"
+    expect_exit: 1
+rubric:
+  - "Output matches spec/SPEC.md Goal."

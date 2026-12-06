@@ -1,0 +1,96 @@
+{
+  "0.1.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 41.21
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:28:36",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-judge",
+        "run": "r_1f5ec5e150",
+        "secs": 8.85
+      },
+      {
+        "at": "2026-12-04T10:12:40",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-judge",
+        "run": "r_2499867b6a",
+        "secs": 31.74
+      },
+      {
+        "at": "2026-12-04T17:58:06",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-judge",
+        "run": "r_383261b8f8",
+        "secs": 41.9
+      },
+      {
+        "at": "2026-12-04T17:58:48",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-judge",
+        "run": "r_e5bffde856",
+        "secs": 41.59
+      },
+      {
+        "at": "2026-12-04T17:59:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-judge",
+        "run": "r_c04e9aac54",
+        "secs": 21.96
+      },
+      {
+        "at": "2026-12-04T18:10:27",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-judge",
+        "run": "r_6c8e2f5d80",
+        "secs": 79.22
+      },
+      {
+        "at": "2026-12-04T18:11:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-judge",
+        "run": "r_c7f8e13d40",
+        "secs": 91.61
+      },
+      {
+        "at": "2026-12-04T18:12:11",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-judge",
+        "run": "r_a1dde3d892",
+        "secs": 12.8
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "ollama-judge",
+    "run": "r_a1dde3d892",
+    "secs": 12.8,
+    "total": 2
+  }
+}

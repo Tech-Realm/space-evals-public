@@ -1,0 +1,14 @@
+checks:
+  - name: score-recorded
+    run: "python3 $LP_PACK_DIR/code/run_eval.py --cases $LP_PACK_DIR/outcome/fixtures/cases.jsonl --outputs $LP_PACK_DIR/outcome/fixtures/outputs.jsonl"
+    expect_regex: "score 0\\.75 \\(3/4\\)"
+  - name: threshold-blocks
+    run: "python3 $LP_PACK_DIR/code/run_eval.py --cases $LP_PACK_DIR/outcome/fixtures/cases.jsonl --outputs $LP_PACK_DIR/outcome/fixtures/outputs.jsonl --min-score 0.9"
+    expect_exit: 1
+  - name: live-ollama-llama3b
+    description: "local Ollama with llama3.2:3b (free)"
+    run: "python3 $LP_PACK_DIR/code/run_eval.py --cases $LP_PACK_DIR/outcome/fixtures/cases.jsonl --ollama llama3.2:3b --min-score 0.5"
+    expect_regex: "score (0\\.[5-9]\\d|1\\.00)"
+    timeout: 600
+rubric:
+  - "Output matches spec/SPEC.md Goal."
