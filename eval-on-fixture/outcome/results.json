@@ -1,9 +1,9 @@
 {
   "0.1.0": {
-    "at": "2026-12-04",
+    "at": "2026-12-06",
     "cost": {
       "api_usd": null,
-      "compute_secs_avg": 44.64
+      "compute_secs_avg": 42.1
     },
     "env": "darwin-a8f040c2",
     "failed": [],
@@ -79,18 +79,27 @@
         "route": "ollama-local",
         "run": "r_1964b86b10",
         "secs": 29.09
+      },
+      {
+        "at": "2026-12-06T16:18:11",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ollama-local",
+        "run": "r_39e8da84d3",
+        "secs": 21.78
       }
     ],
     "inputs": "default",
     "ok": true,
     "passed": 3,
     "reliability": {
-      "ok": 8,
-      "total": 8
+      "ok": 9,
+      "total": 9
     },
     "route": "ollama-local",
-    "run": "r_1964b86b10",
-    "secs": 29.09,
+    "run": "r_39e8da84d3",
+    "secs": 21.78,
     "total": 3
   }
 }
